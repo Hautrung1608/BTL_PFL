@@ -125,7 +125,7 @@ class DatabaseSeeder extends Seeder
             $borrowing->refreshStatus();
         }
 
-        // Tài khoản mẫu cho 3 vai trò (mật khẩu: password)
+        // Tài khoản mẫu cho 3 vai trò
         User::create(['name' => 'Quản trị viên', 'email' => 'admin@gmail.com', 'password' => 'admin123', 'role' => User::ROLE_ADMIN]);
         User::create(['name' => 'Thủ thư Mai', 'email' => 'thuthu@gmail.com', 'password' => 'thuthu123', 'role' => User::ROLE_LIBRARIAN]);
         User::create([
